@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.38.3
+
+- Update bundled ntfy to 2.38.3.
+- Align the add-on version, build version and published multi-platform image tag.
+
 ## 2.21.0
 
 - Initial release with ntfy v2.21.0

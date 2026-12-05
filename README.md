@@ -1,7 +1,7 @@
 # ntfy Home Assistant Add-on
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![ntfy](https://img.shields.io/badge/ntfy-v2.21.1-green.svg)](https://github.com/binwiederhier/ntfy)
+[![ntfy](https://img.shields.io/badge/ntfy-v2.38.3-green.svg)](https://github.com/binwiederhier/ntfy)
 
 Run a self-hosted [ntfy](https://ntfy.sh/) notification server directly in [Home Assistant](https://www.home-assistant.io/) as an add-on.
 
