@@ -1,6 +1,6 @@
 ---
 name: ntfy
-version: 2.38.3
+version: 2.38.4
 image: ghcr.io/dmitrykadyshev/hassio-addons-ntfy
 slug: ntfy
 description: Send push notifications to your phone or desktop using PUT/POST

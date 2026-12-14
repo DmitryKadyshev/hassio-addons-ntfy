@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.38.4
+
+- Update bundled ntfy to 2.38.4, with security fixes for Web Push and email notifications.
+
 ## 2.38.3
 
 - Update bundled ntfy to 2.38.3.
